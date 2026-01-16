@@ -1,0 +1,11 @@
+date,description,montant,type
+2024-01-15,Vente Produit Logiciel A,12500.50,revenu
+2024-01-16,Paiement Loyer Bureau,4500.00,depense
+2024-01-18,Service Consulting Client X,8000.00,revenu
+2024-01-20,Achat Matériel Informatique,3200.75,depense
+2024-01-22,Abonnement Internet & Cloud,650.00,depense
+2024-01-25,Vente Licence Utilisateur,2100.00,revenu
+2024-01-28,Frais de Déplacement,420.30,depense
+2024-02-01,Maintenance Serveur,1200.00,depense
+2024-02-05,Règlement Facture Client Y,15000.00,revenu
+2024-02-10,Fournitures de Bureau,150.20,depense
